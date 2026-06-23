@@ -1,0 +1,27 @@
+#container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 960px;
+}
+
+
+.newDivs {
+    border: 1px black solid;
+
+    width: 60px;
+    height: 60px;
+
+    /* this means the border is included inside the 40px, not added on top.
+    box-sizing does not add the border to the width */
+    box-sizing: border-box;
+}
+
+h1 {
+    text-align: center;
+}
+
+.mybtn {
+    text-align: center;
+    margin: 32px;
+}
